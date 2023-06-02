@@ -1,0 +1,32 @@
+{
+  "name": "webshop-authentication",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@googlemaps/js-api-loader": "^1.15.1",
+    "@googlemaps/markerclusterer": "^2.1.3",
+    "@growthbunker/vueflags": "^0.1.14",
+    "@mdi/font": "7.0.96",
+    "axios": "^1.3.4",
+    "pinia": "^2.0.23",
+    "roboto-fontface": "*",
+    "sockjs-client": "^1.6.1",
+    "stomp": "^0.1.1",
+    "stompjs": "^2.3.3",
+    "vue": "^3.2.38",
+    "vue-country-flag-next": "^2.3.2",
+    "vue-router": "^4.0.0",
+    "vuetify": "^3.0.0",
+    "webfontloader": "^1.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^3.0.3",
+    "sass": "^1.62.1",
+    "vite": "^3.1.9",
+    "vite-plugin-vuetify": "^1.0.0-alpha.12"
+  }
+}
